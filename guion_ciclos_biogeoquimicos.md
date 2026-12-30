@@ -51,6 +51,8 @@ Un **compartimento** es un lugar en el que un elemento se almacena durante poco 
 
 Un **reservorio** es un lugar en el que el elemento se almacena durante millones de años. El carbono de la roca caliza, de origen biogénico, se fijó hace millones de años en las estructuras de carbonato cálcico de distintos organismos, muchos de ellos fotosintéticos, y desde entonces permanece “escondido”. Ningún organismo se alimenta de roca caliza ni extrae de ella ese carbono. Los combustibles fósiles son otro ejemplo de reservorio. En este caso, los seres humanos los estamos utilizando para obtener su energía, y eso hace que dejen de estar aislados del ciclo corto y se conviertan en una fuente.
 
+![Relieves de roca caliza junto al mar, un ejemplo de reservorio de carbono](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/caliza.png)
+
 ### 2.4. Flujos, fuentes y sumideros
 
 Si hay lugares en los que se almacena un elemento, debe haber también un paso de materia de unos a otros. Un **flujo** es la tasa de transferencia de un elemento entre compartimentos o reservorios, y se mide en términos anuales.
@@ -73,13 +75,18 @@ El ciclo del carbono permite ver cómo funcionan juntos los elementos que se aca
 El carbono del planeta se reparte entre los siguientes lugares:
 
 - **Rocas de la corteza terrestre.** Son fundamentalmente rocas sedimentarias calizas. Casi todas se han formado como consecuencia de la actividad biológica: distintos organismos, muchos de ellos fotosintéticos, como las algas, fijaron carbono en forma de carbonato cálcico hace miles de millones de años y ese carbono se fue almacenando.
+
+  ![Estromatolitos, estructuras de carbonato cálcico formadas por comunidades de microorganismos fotosintéticos](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/estromatolitos.png)
+
+  ![Cocolitóforo, un alga unicelular cubierta de placas de carbonato cálcico, visto al microscopio electrónico](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/cocolitoforal.png)
+
 - **Océano.** Contiene carbono disuelto, que contribuye a regular el pH del agua y está en equilibrio con el CO<sub>2</sub> de la atmósfera.
 - **Atmósfera.** El carbono se encuentra sobre todo en forma de CO<sub>2</sub>.
 - **Combustibles fósiles.** El carbón y el petróleo también tienen origen biológico. Proceden de la actividad fotosintética de algas y plantas de épocas remotas.
 - **Suelos y materia orgánica muerta.** Almacenan una cantidad enorme de carbono.
 - **Biosfera.** Los organismos están hechos fundamentalmente de carbono, junto con otros elementos.
 
-Las rocas y los combustibles fósiles tienen algo en común: el carbono que contienen fue retirado de la circulación. No hay bacterias ni ningún otro organismo que pueda alimentarse de los combustibles fósiles, de modo que ese carbono queda fuera del alcance de los seres vivos.
+Las rocas y los combustibles fósiles tienen algo en común: el carbono que contienen fue retirado de la circulación. Algunas bacterias y algunos hongos pueden degradar el petróleo, por ejemplo tras un vertido. En los yacimientos, sin embargo, ese carbono está en gran medida fuera del alcance de los seres vivos, por la falta de oxígeno y el aislamiento.
 
 La unidad de trabajo para cuantificar estos almacenes es la gigatonelada, que equivale a 10<sup>9</sup> toneladas métricas. La siguiente tabla recoge la “foto fija” del carbono en el planeta.
 
@@ -109,6 +116,8 @@ En este balance anual no aparecen ni la roca ni los combustibles fósiles como a
 
 El ciclo del carbono es, en realidad, la suma de dos ciclos con velocidades muy distintas. Junto al ciclo corto existe un **ciclo largo**, lentísimo, que desplaza carbono desde casi todos los compartimentos hacia los combustibles fósiles y la roca. A escala de miles de millones de años hay una tendencia a retirar carbono de la atmósfera y a “esconderlo” de la vida.
 
+![Evolución de la luminosidad solar, la temperatura de la Tierra y la concentración de oxígeno, CO2 y metano en la atmósfera durante los últimos 4.000 millones de años](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/temperatura_eones.png)
+
 La siguiente figura es un fotograma de [este](https://www.youtube.com/watch?v=dwVsD9CiokY) vídeo, en el que se muestra una combinación del ciclo largo y del corto. 
 
 ![efecto de la quema de combustibles fósiles](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/efecto_quema_combustibles.png)
@@ -120,6 +129,8 @@ El océano ayuda a entender la conexión entre ambos ciclos. El CO<sub>2</sub> d
 Cuando los sedimentos caen al fondo del océano y ningún organismo los utiliza, se compactan por la presión y acaban formando rocas. En ese momento el carbono sale del ciclo corto y pasa al largo. El camino inverso, de la roca a la atmósfera, se debe fundamentalmente a los volcanes y a la meteorización.
 
 Los combustibles fósiles se originan de una forma parecida. Algunos restos biológicos quedan alejados del oxígeno al sedimentar y, por tanto, no pueden ser respirados de manera eficiente. Se depositan unos encima de otros y, después de millones de años sin que ningún organismo los consuma, ese carbono queda también retirado del sistema.
+
+![Recreación de un bosque pantanoso de una época remota, cuyos restos vegetales pudieron dar lugar a combustibles fósiles](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/jurasico.png)
 
 > **Pregunta del aula.** ¿El carbón vegetal que se compra para una barbacoa forma parte de los combustibles fósiles?
 >
@@ -134,6 +145,8 @@ Con la mirada de los ciclos biogeoquímicos, el problema del cambio climático c
 Desde el punto de vista de nuestra sociedad, el reto consiste en gestionar la emisión de unos 10.000 millones de toneladas de carbono fósil al año, una cifra que sigue creciendo. También hay que gestionar la capacidad del sistema planetario para absorber ese exceso sin que se generen problemas.
 
 Uno de esos problemas ocurre en el océano. Al aumentar el CO<sub>2</sub> de la atmósfera, aumenta también el CO<sub>2</sub> disuelto en el agua, por una cuestión de equilibrio químico. Eso hace que baje el pH del océano, y los organismos marinos que producen concha la fabrican con mayor dificultad cuando el pH baja, porque disminuye el carbonato disponible. Si esos organismos dejaran de producir concha, se produciría un colapso biológico importante.
+
+![Arrecife de coral, construido por organismos marinos que fabrican estructuras de carbonato cálcico](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/coral.png)
 
 > **Pregunta del aula.** ¿Se agotarán los combustibles fósiles?
 >
@@ -153,7 +166,9 @@ Toda esta maquinaria no está grabada en el genoma de ninguno de los organismos 
 
 Del ciclo del nitrógeno interesa destacar aquí una sola idea: los seres humanos nos hemos convertido en una fuerza a escala planetaria. El detalle del ciclo corresponde a la microbiología.
 
-Hasta hace poco más de un siglo, la fijación del nitrógeno, es decir, su paso desde la atmósfera a formas que los seres vivos pueden utilizar, era un proceso casi exclusivamente natural. Una pequeña parte se debía a los rayos. El resto era obra de un grupo de bacterias capaces de tomar el nitrógeno del aire, denominadas **diazotrofas**. A principios del siglo XX, el ser humano aprendió a fijar nitrógeno a escala industrial mediante el proceso de Haber-Bosch. Desde entonces, la cantidad que fijamos ha crecido hasta ser del mismo orden de magnitud que la que fijan las bacterias en los ecosistemas terrestres.
+Hasta hace poco más de un siglo, la fijación del nitrógeno, es decir, su paso desde la atmósfera a formas que los seres vivos pueden utilizar, era un proceso casi exclusivamente natural. Una pequeña parte se debía a los rayos. El resto era obra de un grupo de bacterias capaces de tomar el nitrógeno del aire, denominadas **diazotrofas**. A principios del siglo XX, el ser humano aprendió a fijar nitrógeno a escala industrial mediante el proceso de Haber-Bosch. Desde entonces, la cantidad que fijamos ha crecido hasta ser del mismo orden de magnitud que la que fijan las bacterias.
+
+![Principales procesos del ciclo global del nitrógeno, con la fijación natural y la de origen humano](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/ciclo_N.png)
 
 Este cambio tiene consecuencias positivas y negativas. Gracias a la fijación industrial hemos aumentado la fertilización de los campos y producimos más alimentos. Sin ella, muchas de las personas que vivimos hoy no existiríamos. De hecho, el nitrógeno fijado industrialmente forma parte de las proteínas de nuestro cuerpo.
 
