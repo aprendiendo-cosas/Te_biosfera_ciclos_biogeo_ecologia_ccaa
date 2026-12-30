@@ -33,15 +33,15 @@ Un **ciclo biogeoquímico** es el conjunto de procesos a través de los cuales u
 
 Dicho de otra forma, los ciclos biogeoquímicos ofrecen una mirada global a la red trófica. Los productores son consumidos por los consumidores, en cada paso se pierde energía en forma de calor, y así sucesivamente. A escala planetaria, la red trófica se entiende con claridad como un proceso de reciclaje de materia y de flujo de energía. Explicar los ciclos biogeoquímicos es, en el fondo, una forma de explicar la red trófica de todo el planeta.
 
-[Figura: esquema de un ciclo biogeoquímico como red trófica a escala planetaria, con productores, consumidores, reciclaje de materia y pérdidas de energía en forma de calor]
+![Esquema de un ciclo biogeoquímico como red trófica a escala planetaria, con productores, consumidores, reciclaje de materia y pérdidas de energía en forma de calor](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/ciclo_biogeo_red_trofica.png)
 
 Como ha ocurrido en los cambios de escala anteriores, este también exige descriptores nuevos. Para caracterizar un ciclo biogeoquímico hay que conocer las formas químicas del elemento, los lugares en los que se acumula y los flujos que conectan esos lugares.
 
 ### 2.2. Formas químicas de un elemento
 
-Lo primero que se analiza en un ciclo biogeoquímico son las distintas formas químicas que adopta el elemento. El carbono, por ejemplo, puede presentarse como CO2, como metano o como parte de las proteínas de una uña, entre otras muchas formas.
+Lo primero que se analiza en un ciclo biogeoquímico son las distintas formas químicas que adopta el elemento. El carbono, por ejemplo, puede presentarse como CO<sub>2</sub>, como metano o como parte de las proteínas de una uña, entre otras muchas formas.
 
-Estudiar el ciclo del carbono implica, por tanto, estudiar cómo este elemento se manifiesta en formas químicas diferentes según el lugar de la Tierra. En la atmósfera predominan el CO2 y el metano. Sin embargo, en las estructuras de los seres vivos hay muy poco CO2 y muy poco metano, y el carbono forma parte de otras moléculas.
+Estudiar el ciclo del carbono implica, por tanto, estudiar cómo este elemento se manifiesta en formas químicas diferentes según el lugar de la Tierra. En la atmósfera predominan el CO<sub>2</sub> y el metano. Sin embargo, en las estructuras de los seres vivos hay muy poco CO<sub>2</sub> y muy poco metano, y el carbono forma parte de otras moléculas.
 
 ### 2.3. Compartimentos y reservorios
 
@@ -73,15 +73,15 @@ El ciclo del carbono permite ver cómo funcionan juntos los elementos que se aca
 El carbono del planeta se reparte entre los siguientes lugares:
 
 - **Rocas de la corteza terrestre.** Son fundamentalmente rocas sedimentarias calizas. Casi todas se han formado como consecuencia de la actividad biológica: distintos organismos, muchos de ellos fotosintéticos, como las algas, fijaron carbono en forma de carbonato cálcico hace miles de millones de años y ese carbono se fue almacenando.
-- **Océano.** Contiene carbono disuelto, que contribuye a regular el pH del agua y está en equilibrio con el CO2 de la atmósfera.
-- **Atmósfera.** El carbono se encuentra sobre todo en forma de CO2.
+- **Océano.** Contiene carbono disuelto, que contribuye a regular el pH del agua y está en equilibrio con el CO<sub>2</sub> de la atmósfera.
+- **Atmósfera.** El carbono se encuentra sobre todo en forma de CO<sub>2</sub>.
 - **Combustibles fósiles.** El carbón y el petróleo también tienen origen biológico. Proceden de la actividad fotosintética de algas y plantas de épocas remotas.
 - **Suelos y materia orgánica muerta.** Almacenan una cantidad enorme de carbono.
 - **Biosfera.** Los organismos están hechos fundamentalmente de carbono, junto con otros elementos.
 
 Las rocas y los combustibles fósiles tienen algo en común: el carbono que contienen fue retirado de la circulación. No hay bacterias ni ningún otro organismo que pueda alimentarse de los combustibles fósiles, de modo que ese carbono queda fuera del alcance de los seres vivos.
 
-La unidad de trabajo para cuantificar estos almacenes es la gigatonelada, que equivale a 10^9 toneladas métricas. La siguiente tabla recoge la “foto fija” del carbono en el planeta.
+La unidad de trabajo para cuantificar estos almacenes es la gigatonelada, que equivale a 10<sup>9</sup> toneladas métricas. La siguiente tabla recoge la “foto fija” del carbono en el planeta.
 
 | Compartimento o reservorio | Carbono (gigatoneladas) |
 | -------------------------- | ----------------------- |
@@ -97,11 +97,11 @@ Según estas cifras, en la roca hay más o menos el doble de carbono que en el o
 
 El **ciclo corto** del carbono es el conjunto de flujos que se producen en un lapso de tiempo anual. Afecta sobre todo a la relación entre la atmósfera y las plantas.
 
-[Figura: esquema del ciclo corto del carbono, con las cantidades almacenadas y los flujos anuales en gigatoneladas]
+![Esquema del ciclo corto del carbono, con las cantidades almacenadas y los flujos anuales en gigatoneladas](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/ciclo_corto.jpg)
 
 La fotosíntesis moviliza en torno a 123 gigatoneladas de carbono al año. La respiración de las plantas devuelve a la atmósfera unas 60, y la del suelo, otras 60. El océano, por su parte, intercambia unas 90 gigatoneladas con la atmósfera.
 
-A estos flujos se suman unas 10 gigatoneladas anuales de carbono que emitimos los seres humanos y que proceden de los combustibles fósiles (10,3 en 2024), y algo más de 1 por el cambio de uso del suelo. De ese total, la vegetación y los suelos absorben alrededor del 21 %, y el océano, el 29 % (media de 2015-2024). El resto, aproximadamente la mitad, se acumula en la atmósfera. Estas cifras son del [Global Carbon Budget 2025](https://repository.library.noaa.gov/view/noaa/74317). La figura es anterior y recoge unas emisiones de 9 gigatoneladas, de las que las plantas absorbían unas 3 y el océano, 2. En todos los casos se trata de toneladas de carbono y no de CO2: una tonelada de carbono equivale a unas 3,67 toneladas de CO2.
+A estos flujos se suman unas 10 gigatoneladas anuales de carbono que emitimos los seres humanos y que proceden de los combustibles fósiles (10,3 en 2024), y algo más de 1 por el cambio de uso del suelo. De ese total, la vegetación y los suelos absorben alrededor del 21 %, y el océano, el 29 % (media de 2015-2024). El resto, aproximadamente la mitad, se acumula en la atmósfera. Estas cifras son del [Global Carbon Budget 2025](https://repository.library.noaa.gov/view/noaa/74317). La figura es anterior y recoge unas emisiones de 9 gigatoneladas, de las que las plantas absorbían unas 3 y el océano, 2. En todos los casos se trata de toneladas de carbono y no de CO<sub>2</sub>: una tonelada de carbono equivale a unas 3,67 toneladas de CO<sub>2</sub>.
 
 En este balance anual no aparecen ni la roca ni los combustibles fósiles como almacenes en formación. La razón es que, en ausencia de seres humanos, los procesos que almacenan carbono en ellos ocurren a un ritmo varios órdenes de magnitud más lento.
 
@@ -109,9 +109,13 @@ En este balance anual no aparecen ni la roca ni los combustibles fósiles como a
 
 El ciclo del carbono es, en realidad, la suma de dos ciclos con velocidades muy distintas. Junto al ciclo corto existe un **ciclo largo**, lentísimo, que desplaza carbono desde casi todos los compartimentos hacia los combustibles fósiles y la roca. A escala de miles de millones de años hay una tendencia a retirar carbono de la atmósfera y a “esconderlo” de la vida.
 
-[Figura: animación del ciclo del carbono entre la época preindustrial y 2017. Cada rectángulo es un compartimento o reservorio, cada bolita es una gigatonelada de carbono y las líneas que los conectan son flujos]
+La siguiente figura es un fotograma de [este](https://www.youtube.com/watch?v=dwVsD9CiokY) vídeo, en el que se muestra una combinación del ciclo largo y del corto. 
 
-El océano ayuda a entender la conexión entre ambos ciclos. El CO2 de la atmósfera se disuelve en el agua superficial, pero la concentración de carbono no disminuye con la profundidad, sino que aumenta. Esto se debe a dos mecanismos que llevan carbono hacia el fondo. El primero es la **bomba biológica**. La fotosíntesis solo ocurre en la zona superficial, a la que llega la luz. Parte de la materia orgánica que se produce allí se hunde y, al ser respirada en profundidad, libera CO2. El segundo es la **bomba de solubilidad**. El agua fría disuelve más CO2 y, al ser más densa, se hunde y lo arrastra consigo. En las zonas profundas, a las que no llega la luz, ese CO2 se acumula porque ningún organismo lo retira mediante la fotosíntesis. Además, el volumen del océano profundo es mucho mayor que el de la capa superficial. Por todo ello, las zonas intermedias y profundas almacenan unas 37.000 gigatoneladas, de un total de 38.000 en el conjunto del océano. En la biosfera terrestre, contando los organismos vivos y los muertos, hay en torno a 2.500.
+![efecto de la quema de combustibles fósiles](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/main/imagenes/efecto_quema_combustibles.png)
+
+
+
+El océano ayuda a entender la conexión entre ambos ciclos. El CO<sub>2</sub> de la atmósfera se disuelve en el agua superficial, pero la concentración de carbono no disminuye con la profundidad, sino que aumenta. Esto se debe a dos mecanismos que llevan carbono hacia el fondo. El primero es la **bomba biológica**. La fotosíntesis solo ocurre en la zona superficial, a la que llega la luz. Parte de la materia orgánica que se produce allí se hunde y, al ser respirada en profundidad, libera CO<sub>2</sub>. El segundo es la **bomba de solubilidad**. El agua fría disuelve más CO<sub>2</sub> y, al ser más densa, se hunde y lo arrastra consigo. En las zonas profundas, a las que no llega la luz, ese CO<sub>2</sub> se acumula porque ningún organismo lo retira mediante la fotosíntesis. Además, el volumen del océano profundo es mucho mayor que el de la capa superficial. Por todo ello, las zonas intermedias y profundas almacenan unas 37.000 gigatoneladas, de un total de 38.000 en el conjunto del océano. En la biosfera terrestre, contando los organismos vivos y los muertos, hay en torno a 2.500.
 
 Cuando los sedimentos caen al fondo del océano y ningún organismo los utiliza, se compactan por la presión y acaban formando rocas. En ese momento el carbono sale del ciclo corto y pasa al largo. El camino inverso, de la roca a la atmósfera, se debe fundamentalmente a los volcanes y a la meteorización.
 
@@ -123,13 +127,13 @@ Los combustibles fósiles se originan de una forma parecida. Algunos restos biol
 
 ### 3.4. La Humanidad en el ciclo del carbono
 
-La revolución industrial incorporó al ciclo corto un actor que estaba fuera de él. El carbón y el petróleo eran un reservorio aislado y los hemos convertido en una fuente. Lo hemos hecho porque la oxidación de sus enlaces carbono-hidrógeno, que forma CO2 y agua, libera mucha energía, y nuestra sociedad la necesita. Esa energía no solo mueve coches y aviones: también forma parte de nuestros cuerpos.
+La revolución industrial incorporó al ciclo corto un actor que estaba fuera de él. El carbón y el petróleo eran un reservorio aislado y los hemos convertido en una fuente. Lo hemos hecho porque la oxidación de sus enlaces carbono-hidrógeno, que forma CO<sub>2</sub> y agua, libera mucha energía, y nuestra sociedad la necesita. Esa energía no solo mueve coches y aviones: también forma parte de nuestros cuerpos.
 
 Con la mirada de los ciclos biogeoquímicos, el problema del cambio climático consiste en que utilizamos carbono de un lugar en el que la vida lo había depositado. Es como si la biosfera hubiera “decidido” retirar de la atmósfera miles de gigatoneladas de carbono y hacer que nadie tuviera acceso a ellas. Los seres humanos hemos descubierto que ahí había mucha energía y hemos optado por usarla. De esta forma aparece un flujo que antes no existía y que desequilibra el ciclo corto.
 
 Desde el punto de vista de nuestra sociedad, el reto consiste en gestionar la emisión de unos 10.000 millones de toneladas de carbono fósil al año, una cifra que sigue creciendo. También hay que gestionar la capacidad del sistema planetario para absorber ese exceso sin que se generen problemas.
 
-Uno de esos problemas ocurre en el océano. Al aumentar el CO2 de la atmósfera, aumenta también el CO2 disuelto en el agua, por una cuestión de equilibrio químico. Eso hace que baje el pH del océano, y los organismos marinos que producen concha la fabrican con mayor dificultad cuando el pH baja, porque disminuye el carbonato disponible. Si esos organismos dejaran de producir concha, se produciría un colapso biológico importante.
+Uno de esos problemas ocurre en el océano. Al aumentar el CO<sub>2</sub> de la atmósfera, aumenta también el CO<sub>2</sub> disuelto en el agua, por una cuestión de equilibrio químico. Eso hace que baje el pH del océano, y los organismos marinos que producen concha la fabrican con mayor dificultad cuando el pH baja, porque disminuye el carbonato disponible. Si esos organismos dejaran de producir concha, se produciría un colapso biológico importante.
 
 > **Pregunta del aula.** ¿Se agotarán los combustibles fósiles?
 >
@@ -165,7 +169,11 @@ Sin embargo, el exceso de nitrógeno genera problemas en los sistemas acuáticos
 ****
 Haz click [aquí](https://github.com/aprendiendo-cosas/Te_ciclos_biogeo_ecologia_ccaa/releases) para ver cómo ha cambiado este guión en los distintos cursos académicos.
 
+---
+
+[Aquí](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/blob/2026_2027/notas_imparticion_Te_biosfera_ciclos_biogeo_ecologia_ccaa.md) puedes ver las notas que tomó el profesor una vez que se impartió la clase.
+
 ****
  <p xmlns:cc="http://creativecommons.org/ns#" >El contenido de este repositorio se puede utilizar bajo la siguiente licencia:  <a  href="https://creativecommons.org/licenses/by-nc-sa/4.0/?ref=chooser-v1"  target="_blank" rel="license noopener noreferrer"  style="display:inline-block;">CC BY-NC-SA 4.0<img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"  alt=""><img  style="height:22px!important;margin-left:3px;vertical-align:text-bottom;"   src="https://mirrors.creativecommons.org/presskit/icons/sa.svg?ref=chooser-v1"  alt=""></a></p> 
 
-<p>Esta licencia no aplica a enlaces a artículos, libros o imágenes no originales. Estos productos tienen su licencia correspondiente.</p>6
+<p>Esta licencia no aplica a enlaces a artículos, libros o imágenes no originales. Estos productos tienen su licencia correspondiente.</p>
