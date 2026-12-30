@@ -33,7 +33,7 @@ Un **ciclo biogeoquímico** es el conjunto de procesos a través de los cuales u
 
 Dicho de otra forma, los ciclos biogeoquímicos ofrecen una mirada global a la red trófica. Los productores son consumidos por los consumidores, en cada paso se pierde energía en forma de calor, y así sucesivamente. A escala planetaria, la red trófica se entiende con claridad como un proceso de reciclaje de materia y de flujo de energía. Explicar los ciclos biogeoquímicos es, en el fondo, una forma de explicar la red trófica de todo el planeta.
 
-![Esquema de un ciclo biogeoquímico como red trófica a escala planetaria, con productores, consumidores, reciclaje de materia y pérdidas de energía en forma de calor](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/ciclo_biogeo_red_trofica.png)
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/ciclo_biogeo_red_trofica.png" alt="Esquema de un ciclo biogeoquímico como red trófica a escala planetaria, con productores, consumidores, reciclaje de materia y pérdidas de energía en forma de calor" width="600">
 
 Como ha ocurrido en los cambios de escala anteriores, este también exige descriptores nuevos. Para caracterizar un ciclo biogeoquímico hay que conocer las formas químicas del elemento, los lugares en los que se acumula y los flujos que conectan esos lugares.
 
@@ -51,7 +51,7 @@ Un **compartimento** es un lugar en el que un elemento se almacena durante poco 
 
 Un **reservorio** es un lugar en el que el elemento se almacena durante millones de años. El carbono de la roca caliza, de origen biogénico, se fijó hace millones de años en las estructuras de carbonato cálcico de distintos organismos, muchos de ellos fotosintéticos, y desde entonces permanece “escondido”. Ningún organismo se alimenta de roca caliza ni extrae de ella ese carbono. Los combustibles fósiles son otro ejemplo de reservorio. En este caso, los seres humanos los estamos utilizando para obtener su energía, y eso hace que dejen de estar aislados del ciclo corto y se conviertan en una fuente.
 
-![Relieves de roca caliza junto al mar, un ejemplo de reservorio de carbono](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/caliza.png)
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/caliza.png" alt="Relieves de roca caliza junto al mar, un ejemplo de reservorio de carbono" width="500">
 
 ### 2.4. Flujos, fuentes y sumideros
 
@@ -76,9 +76,9 @@ El carbono del planeta se reparte entre los siguientes lugares:
 
 - **Rocas de la corteza terrestre.** Son fundamentalmente rocas sedimentarias calizas. Casi todas se han formado como consecuencia de la actividad biológica: distintos organismos, muchos de ellos fotosintéticos, como las algas, fijaron carbono en forma de carbonato cálcico hace miles de millones de años y ese carbono se fue almacenando.
 
-  ![Estromatolitos, estructuras de carbonato cálcico formadas por comunidades de microorganismos fotosintéticos](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/estromatolitos.png)
+  <img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/estromatolitos.png" alt="Estromatolitos, estructuras de carbonato cálcico formadas por comunidades de microorganismos fotosintéticos" width="500">
 
-  ![Cocolitóforo, un alga unicelular cubierta de placas de carbonato cálcico, visto al microscopio electrónico](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/cocolitoforal.png)
+  <img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/cocolitoforal.png" alt="Cocolitóforo, un alga unicelular cubierta de placas de carbonato cálcico, visto al microscopio electrónico" width="400">
 
 - **Océano.** Contiene carbono disuelto, que contribuye a regular el pH del agua y está en equilibrio con el CO<sub>2</sub> de la atmósfera.
 - **Atmósfera.** El carbono se encuentra sobre todo en forma de CO<sub>2</sub>.
@@ -120,7 +120,7 @@ El ciclo del carbono es, en realidad, la suma de dos ciclos con velocidades muy 
 
 La siguiente figura es un fotograma de [este](https://www.youtube.com/watch?v=dwVsD9CiokY) vídeo, en el que se muestra una combinación del ciclo largo y del corto. 
 
-![efecto de la quema de combustibles fósiles](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/efecto_quema_combustibles.png)
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/efecto_quema_combustibles.png" alt="efecto de la quema de combustibles fósiles" width="750">
 
 
 
@@ -130,7 +130,7 @@ Cuando los sedimentos caen al fondo del océano y ningún organismo los utiliza,
 
 Los combustibles fósiles se originan de una forma parecida. Algunos restos biológicos quedan alejados del oxígeno al sedimentar y, por tanto, no pueden ser respirados de manera eficiente. Se depositan unos encima de otros y, después de millones de años sin que ningún organismo los consuma, ese carbono queda también retirado del sistema.
 
-![Recreación de un bosque pantanoso del carbonífero, cuyos restos vegetales pudieron dar lugar a combustibles fósiles](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/carbonifero.png)
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/carbonifero.png" alt="Recreación de un bosque pantanoso del carbonífero, cuyos restos vegetales pudieron dar lugar a combustibles fósiles" width="400">
 
 > **Pregunta del aula.** ¿El carbón vegetal que se compra para una barbacoa forma parte de los combustibles fósiles?
 >
@@ -146,7 +146,7 @@ Desde el punto de vista de nuestra sociedad, el reto consiste en gestionar la em
 
 Uno de esos problemas ocurre en el océano. Al aumentar el CO<sub>2</sub> de la atmósfera, aumenta también el CO<sub>2</sub> disuelto en el agua, por una cuestión de equilibrio químico. Eso hace que baje el pH del océano, y los organismos marinos que producen concha la fabrican con mayor dificultad cuando el pH baja, porque disminuye el carbonato disponible. Si esos organismos dejaran de producir concha, se produciría un colapso biológico importante.
 
-![Arrecife de coral, construido por organismos marinos que fabrican estructuras de carbonato cálcico](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/coral.png)
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/coral.png" alt="Arrecife de coral, construido por organismos marinos que fabrican estructuras de carbonato cálcico" width="400">
 
 > **Pregunta del aula.** ¿Se agotarán los combustibles fósiles?
 >
@@ -168,7 +168,7 @@ Del ciclo del nitrógeno interesa destacar aquí una sola idea: los seres humano
 
 Hasta hace poco más de un siglo, la fijación del nitrógeno, es decir, su paso desde la atmósfera a formas que los seres vivos pueden utilizar, era un proceso casi exclusivamente natural. Una pequeña parte se debía a los rayos. El resto era obra de un grupo de bacterias capaces de tomar el nitrógeno del aire, denominadas **diazotrofas**. A principios del siglo XX, el ser humano aprendió a fijar nitrógeno a escala industrial mediante el proceso de Haber-Bosch. Desde entonces, la cantidad que fijamos ha crecido hasta ser del mismo orden de magnitud que la que fijan las bacterias.
 
-![Principales procesos del ciclo global del nitrógeno, con la fijación natural y la de origen humano](https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/ciclo_N.png)
+<img src="https://github.com/aprendiendo-cosas/Te_biosfera_ciclos_biogeo_ecologia_ccaa/raw/2026_2027/imagenes/ciclo_N.png" alt="Principales procesos del ciclo global del nitrógeno, con la fijación natural y la de origen humano" width="750">
 
 Este cambio tiene consecuencias positivas y negativas. Gracias a la fijación industrial hemos aumentado la fertilización de los campos y producimos más alimentos. Sin ella, muchas de las personas que vivimos hoy no existiríamos. De hecho, el nitrógeno fijado industrialmente forma parte de las proteínas de nuestro cuerpo.
 
