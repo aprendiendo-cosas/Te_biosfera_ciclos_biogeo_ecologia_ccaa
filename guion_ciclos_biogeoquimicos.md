@@ -1,4 +1,4 @@
-# Guión de la sesión denominada "Ciclos biogeoquímicos"
+# Ciclos biogeoquímicos
 
 
 > + **_Versión_**: 2026-2027
